@@ -1,4 +1,4 @@
-<html><head></head><body><h1>Technical Design Document (TDD)</h1>
+
 <h2>MVP Sistema de Gestão de Horas para ONG COMQ</h2>
 <h3>1. Introdução</h3>
 <p>Este documento descreve o design técnico do MVP de uma aplicação web destinada à gestão de horas trabalhadas por voluntários da ONG COMQ.</p>
